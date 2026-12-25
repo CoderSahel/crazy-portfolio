@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sahel Bej | Flutter, Spring Boot and AI</title>
+  <meta name="description" content="Sahel Bej is a software developer who builds the whole app: Flutter screens, Spring Boot backends, AI and the data underneath." />
+  <meta property="og:title" content="Sahel Bej | I build all of it" />
+  <meta property="og:description" content="Flutter apps, Spring Boot backends, and the AI in between." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f1f2f0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ffd02e'/><path d='M16 5l11 6-11 6L5 11z' fill='%2316201c'/><path d='M5 16l11 6 11-6M5 21l11 6 11-6' fill='none' stroke='%2316201c' stroke-width='2.4'/></svg>" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <a class="skip" href="#experience">Skip to experience</a>
+  <header>
+    <a href="#top">Sahel Bej</a>
+    <nav aria-label="Main">
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a class="wide" href="#wins">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="journey" id="top">
+      <div class="stage" aria-hidden="true">
+        <div class="phone">
+          <div class="slab" data-layer="data"><div class="face">
+            <h4>Data</h4>
+            <table><thead><tr><th>item</th><th>type</th><th>amount</th></tr></thead><tbody id="rows"></tbody></table>
+          </div></div>
+          <div class="slab" data-layer="ai"><div class="face">
+            <h4>AI</h4>
+            <p class="heard">You wrote</p><p id="heard"></p>
+            <p class="heard">I understood</p><p id="category"></p>
+            <dl><div><dt>Item</dt><dd id="read-item"></dd></div><div><dt>Amount</dt><dd id="read-amount"></dd></div></dl>
+          </div></div>
+          <div class="slab" data-layer="backend"><div class="face">
+            <h4>Backend</h4>
+            <ul class="api"><li>POST <b>/expenses</b></li><li>GET <b>/budget</b></li><li>GET <b>/reports</b></li></ul>
+            <ul class="checks"><li>Signed in</li><li>Allowed to add</li><li>Safe to run</li></ul>
+          </div></div>
+          <div class="slab" data-layer="screen"><div class="face">
+            <p class="small">Left this month</p>
+            <p id="left"></p>
+            <div class="bar"><span id="bar"></span></div>
+            <ul id="list"></ul>
+            <p class="add">Add expense</p>
+          </div></div>
+          <span class="pulse"></span>
+        </div>
+      </div>
+
+      <div class="chapters">
+        <article class="hero">
+          <h1>Sahel Bej</h1>
+          <p class="big">I build all of it.</p>
+          <p>Software developer at Ericsson. I make Flutter apps, the Spring Boot backends behind them, and the AI in between.</p>
+          <a class="button" href="#skills">Take it apart</a>
+        </article>
+        <article id="skills">
+          <h2>Every app is a stack</h2>
+          <p class="big">Send an expense through the layers.</p>
+          <form id="send">
+            <label for="say">What did you spend?</label>
+            <div class="field"><input id="say" autocomplete="off" maxlength="60" value="Auto to office 120" /><button class="button" type="submit">Add it</button></div>
+            <div id="tries"></div>
+          </form>
+          <p id="status" role="status">Try your own words. It needs an amount.</p>
+          <p class="note">A demo with sample data that runs in your browser. Simple rules stand in for the AI.</p>
+        </article>
+        <article>
+          <h2>The screen</h2>
+          <p class="big">I build Flutter apps that run on Android and iOS from one codebase.</p>
+          <ul><li>Real-time chat, voice calls and push notifications</li><li>Deep links and several languages</li><li>Clean, responsive interfaces</li></ul>
+          <p>Proof: a <a href="https://play.google.com/store/apps/details?id=com.saamay.user">published app</a> and <a href="https://github.com/CoderSahel/Task-app">Task App</a>.</p>
+        </article>
+        <article>
+          <h2>The backend</h2>
+          <p class="big">I build the part that keeps its promises, in Java and Spring Boot.</p>
+          <ul><li>REST APIs that apps can rely on</li><li>Secure sign-in with Spring Security and JWT</li><li>Budgets, limits and reports</li></ul>
+          <p>Proof: <a href="https://github.com/CoderSahel/MoneyManager">Money Manager</a>. I also work on telecom software at <a href="#experience">Ericsson</a>.</p>
+        </article>
+        <article>
+          <h2>The intelligence</h2>
+          <p class="big">I put AI where it saves someone effort, then connect it to the product.</p>
+          <ul><li>Deep learning models in PyTorch</li><li>Detection from cameras and sensors</li><li>Results sent to web apps, maps and phones</li></ul>
+          <p>Proof: <a href="https://github.com/CoderSahel/Intrusion-Detection">Intrusion Detection</a> and <a href="#research">three papers</a>.</p>
+        </article>
+        <article>
+          <h2>The data</h2>
+          <p class="big">I design the storage underneath, so nothing gets lost.</p>
+          <ul><li>PostgreSQL and MySQL for backends</li><li>SQLite for apps that work offline</li><li>Firebase for live updates</li></ul>
+          <p>Proof: <a href="https://github.com/CoderSahel/MoneyManager">Money Manager</a> on PostgreSQL, <a href="https://github.com/CoderSahel/Task-app">Task App</a> on SQLite.</p>
+        </article>
+        <article>
+          <h2>Back in one piece</h2>
+          <p class="big">One developer who understands every layer.</p>
+          <a class="button" href="#work">See what I've made</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>Ericsson</h3>
+        <div>
+          <p class="big">Software Developer</p>
+          <p>I work on Ericsson Dynamic Activation, the platform telecom operators use to switch on mobile and fixed services automatically.</p>
+        </div>
+        <p>Current role</p>
+      </div>
+      <div class="job">
+        <h3>DOTIDEA Infotech</h3>
+        <div>
+          <p class="big">App Development Intern, Flutter</p>
+          <p>I built the interface and API connections for a <a href="https://play.google.com/store/apps/details?id=com.saamay.user">published app</a>, along with real-time chat, voice calls, push notifications, deep links and support for several languages.</p>
+        </div>
+        <p>March to June 2025</p>
+      </div>
+      <div class="job">
+        <h3>Education</h3>
+        <div>
+          <p class="big">B.Tech, Information Technology</p>
+          <p>Techno International New Town, Kolkata.</p>
+        </div>
+        <p>2021 to 2025</p>
+      </div>
+      <p class="tools"><b>Also in the toolbox</b> Docker, Git, Linux, AWS, GCP, Python, Flask, React, Node.js, C++, Raspberry Pi</p>
+    </section>
+
+    <section id="work">
+      <h2>Work</h2>
+      <div class="projects">
+        <a href="https://github.com/CoderSahel/MoneyManager">
+          <h3>Money Manager</h3>
+          <div><p>A personal finance backend with expense tracking, monthly budgets, reports and secure sign-in.</p><p class="tech">Java, Spring Boot, Spring Security, PostgreSQL</p></div>
+          <ul><li class="backend">Backend</li><li class="data">Data</li></ul>
+        </a>
+        <a href="https://github.com/CoderSahel/Task-app">
+          <h3>Task App</h3>
+          <div><p>Tasks, priorities and deadlines on Android and iOS, working fully offline.</p><p class="tech">Flutter, Dart, SQLite, Provider</p></div>
+          <ul><li class="screen">Screen</li><li class="data">Data</li></ul>
+        </a>
+        <a href="https://github.com/CoderSahel/Intrusion-Detection">
+          <h3>Intrusion Detection</h3>
+          <div><p>Spots people crossing a border area on CCTV, places them on a live map and alerts phones.</p><p class="tech">Python, PyTorch, OpenCV, Flask, Firebase</p></div>
+          <ul><li class="screen">Screen</li><li class="backend">Backend</li><li class="ai">AI</li><li class="data">Data</li></ul>
+        </a>
+        <a href="https://github.com/CoderSahel/AI-Enabled-Choreography">
+          <h3>AI-Enabled Choreography</h3>
+          <div><p>Learns from motion capture and generates new dance sequences.</p><p class="tech">Python, PyTorch, LSTM autoencoder</p></div>
+          <ul><li class="ai">AI</li></ul>
+        </a>
+        <a href="https://github.com/CoderSahel/Braillification">
+          <h3>Braillification</h3>
+          <div><p>Turns PDF text into Braille and audio that visually impaired readers can download.</p><p class="tech">Python, Flask, GCP</p></div>
+          <ul><li class="screen">Screen</li><li class="backend">Backend</li></ul>
+        </a>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <div class="papers">
+        <a href="https://doi.org/10.1007/978-981-96-6534-1_8"><h3>Safe-Steer</h3><p>Real-time driver profiling with cameras, motion sensors and deep learning.</p><p class="tech">Springer, 2025</p></a>
+        <a href="https://doi.org/10.1109/APSIT58554.2023.10201720"><h3>SmartPave</h3><p>Finding and tracking potholes with object detection and ultrasonic sensors.</p><p class="tech">IEEE, 2023. First author, 11 citations</p></a>
+        <a href="https://scholar.google.com/citations?user=Alg7PwgAAAAJ"><h3>Alokh Vision</h3><p>Automatic drone detection for border surveillance with deep learning.</p><p class="tech">Conference paper, 2023</p></a>
+      </div>
+    </section>
+
+    <section id="wins">
+      <h2>Achievements</h2>
+      <div class="finalist">
+        <p>National finalist</p>
+        <p>Smart India Hackathon 2022 Grand Finale, with the drone project Alokh Vision.</p>
+      </div>
+      <ul class="ranks">
+        <li><b>1st</b><strong>Smart India Hackathon 2023</strong><span>Of 90+ teams, selection round</span></li>
+        <li><b>3rd</b><strong>Scintilla science exhibition 2022</strong><span>Of 30+ teams</span></li>
+        <li><b>4th</b><strong>Google Solution Challenge 2023</strong><span>Of 50+ teams, college round</span></li>
+        <li><b>6th</b><strong>Kavach 2023</strong><span>Of 70+ teams, college round</span></li>
+      </ul>
+      <div class="split">
+        <h3>Teaching and community</h3>
+        <ul class="rows">
+          <li><b>AI/ML Lead, Coding Club TINT</b><span>Ran machine learning bootcamps for more than 100 students.</span></li>
+          <li><b>Speaker, TINT ACM Student Chapter</b><span>Gave a talk on machine learning to more than 50 students.</span></li>
+          <li><b>Volunteer, ICDAI 2023</b><span>Managed registration for more than 50 authors.</span></li>
+        </ul>
+      </div>
+      <div class="split">
+        <h3>16 events in three years</h3>
+        <div class="events">
+          <div><h4>2024</h4><ul>
+            <li>SIT ICOE Hackathon<span>Participant</span></li>
+            <li>Hack-O-Nova 2.0<span>Participant</span></li>
+          </ul></div>
+          <div><h4>2023</h4><ul>
+            <li>Smart India Hackathon<span>Participant</span></li>
+            <li>Hack4Bengal<span>Participant</span></li>
+            <li>APSIT conference<span>Presenter</span></li>
+            <li>ICDAI conference<span>Volunteer</span></li>
+            <li>SBH hackathon<span>Participant</span></li>
+            <li>Kavach<span>Participant</span></li>
+            <li>Google Solution Challenge<span>Participant</span></li>
+            <li>TINT ACM dev talk<span>Speaker</span></li>
+          </ul></div>
+          <div><h4>2022</h4><ul>
+            <li>Smart India Hackathon Grand Finale<span>Finalist</span></li>
+            <li>Smart India Hackathon internal round<span>Participant</span></li>
+            <li>Tech-a-Thon<span>Participant</span></li>
+            <li>Scintilla exhibition<span>3rd place</span></li>
+            <li>CodeHunt 3.0<span>Participant</span></li>
+            <li>AR and VR workshop<span>Participant</span></li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="split">
+        <h3>Certificates</h3>
+        <ul class="rows">
+          <li><a href="https://www.udemy.com/certificate/UC-e6944654-188a-43a4-8843-aca87a37d194/">PyTorch for Deep Learning</a><span>Udemy, 2024</span></li>
+          <li><a href="https://www.udemy.com/certificate/UC-97188285-e2c8-4e98-aad8-d9b1ae9b9625/">Project Development Using Java</a><span>Udemy, 2024</span></li>
+          <li><a href="https://coursera.org/share/336d98e2bb69cd29527db82ccf47855e">Web Design for Everybody</a><span>Coursera, 2023</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Need something built?</h2>
+      <p class="big">Send me the problem. I'll take it apart.</p>
+      <ul>
+        <li><a href="mailto:sahel22.vis@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/sahel-bej/">LinkedIn</a></li>
+        <li><a href="https://github.com/CoderSahel">GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=Alg7PwgAAAAJ">Scholar</a></li>
+      </ul>
+    </section>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
