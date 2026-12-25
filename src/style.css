@@ -148,6 +148,7 @@ main > section > h2 { margin-bottom: clamp(36px, 6vh, 64px); }
 
 #contact { display: grid; align-content: center; background: var(--ground); min-height: 88svh; }
 #contact h2 { font-size: clamp(56px, 11vw, 184px); margin-bottom: 28px; }
+#contact .mail { margin-top: 12px; }
 #contact ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 56px; }
 #contact li a { display: flex; align-items: center; min-height: 84px; padding: 0 24px; border-radius: 20px; background: var(--ink); color: #fff; font: 700 24px var(--display); text-decoration: none; transition: transform .15s; }
 #contact li a:hover { transform: translateY(-4px); }
