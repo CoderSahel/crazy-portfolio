@@ -111,3 +111,34 @@ for (const text of ['Chai 20', 'Movie with friends 350', 'Paid 799 for wifi']) {
   b.addEventListener('click', () => { if (!busy) { say.value = text; void run() } })
   $('tries').append(b)
 }
+
+/* ---------- Event certificates ---------- */
+const certs = [...document.querySelectorAll<HTMLAnchorElement>('.certs a')]
+const viewer = $<HTMLDialogElement>('cert')
+let shown = 0
+
+function show(i: number) {
+  shown = (i + certs.length) % certs.length
+  const cert = certs[shown]
+  const picture = viewer.querySelector('img')!
+  picture.src = cert.href
+  picture.alt = cert.querySelector('img')!.alt
+  viewer.querySelector('b')!.textContent = cert.querySelector('b')!.textContent
+  viewer.querySelector('span')!.textContent = cert.querySelector('span')!.textContent
+}
+
+certs.forEach((cert, i) => cert.addEventListener('click', (e) => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return
+  e.preventDefault()
+  show(i)
+  viewer.showModal()
+}))
+viewer.addEventListener('click', (e) => {
+  const target = e.target as HTMLElement
+  if (target === viewer || 'close' in target.dataset) viewer.close()
+  else if (target.dataset.step) show(shown + Number(target.dataset.step))
+})
+viewer.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') show(shown - 1)
+  if (e.key === 'ArrowRight') show(shown + 1)
+})
